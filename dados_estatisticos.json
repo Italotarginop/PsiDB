@@ -1,0 +1,48 @@
+{
+  "prevalencia_global": {
+    "depressao_adolescentes_pct": 4.6,
+    "ansiedade_adolescentes_pct": 3.6,
+    "transtornos_mentais_10_19_pct": 14.0,
+    "suicidio_2a_causa_15_29": true
+  },
+  "brasil": {
+    "depressao_adultos_pns_pct": 10.2,
+    "ansiedade_adultos_pns_pct": 8.9,
+    "jovens_tristeza_persistente_pct": 36.0,
+    "cyberbullying_vitimas_pct": 29.0,
+    "horas_tela_media_jovens": 5.4,
+    "uso_redes_sociais_jovens_pct": 86.0
+  },
+  "eua": {
+    "teens_depressao_persistente_pct": 42.0,
+    "teens_ansiedade_pct": 29.0,
+    "teens_cyberbullying_pct": 16.0,
+    "horas_tela_media_teens": 8.4,
+    "teens_redes_sociais_diario_pct": 95.0
+  },
+  "reino_unido": {
+    "instagram_pior_saude_mental": true,
+    "youtube_melhor_saude_mental": true,
+    "jovens_perda_sono_redes_pct": 70.0
+  },
+  "correlacoes_literatura": {
+    "tela_depressao_r": 0.27,
+    "redes_ansiedade_r": 0.25,
+    "uso_noturno_sono_r": -0.42,
+    "cyberbullying_autoestima_r": -0.38,
+    "redes_solidao_r": 0.2
+  },
+  "plataformas_ranking_rsph": {
+    "YouTube": 1,
+    "Twitter": 2,
+    "Facebook": 3,
+    "Snapchat": 4,
+    "Instagram": 5
+  },
+  "tendencias_temporais": {
+    "aumento_depressao_2012_2023_pct": 60.0,
+    "aumento_ansiedade_2012_2023_pct": 50.0,
+    "aumento_uso_redes_2012_2023_pct": 120.0,
+    "aumento_cyberbullying_2015_2023_pct": 70.0
+  }
+}
